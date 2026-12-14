@@ -13,8 +13,14 @@ on:
 jobs:
   first:
     runs-on: ubuntu-latest
+    env:
+      github: $GITHUB_WORKSPACE
     steps:
+      - name: intialise-code
+        uses: actions/checkout@v7
+         
       - name: first-step
         run: |
              bash setup.sh
-             echo " completed
+             echo " completed - ${{ github.repository }}"
+             echo $GITHUB_WORKSPACE
