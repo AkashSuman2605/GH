@@ -24,3 +24,7 @@ jobs:
              bash setup.sh
              echo " completed - ${{ github.repository }}"
              echo $GITHUB_WORKSPACE
+      - name: cmds
+        run: |
+             ls -la
+             git --version
