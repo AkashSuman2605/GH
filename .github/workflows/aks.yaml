@@ -22,7 +22,7 @@ jobs:
       - name: first-step
         run: |
              bash setup.sh
-             echo " completed - ${{ github.repository }}"
+             echo " iiiicompleted - ${{ github.repository }}"
              echo $GITHUB_WORKSPACE
       - name: cmds
         run: |
